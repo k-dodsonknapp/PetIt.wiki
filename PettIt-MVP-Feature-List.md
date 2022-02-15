@@ -34,7 +34,24 @@ PettIt is a social media app that allows one to be able to share and view pets t
 * Logged in users can edit and delete their own comments. 
 * Every community member as well as unregistered users are able to view comments on posts. 
 
-## 4. Photos
+## 4. Upvoting
+
+###
+
+* Logged in users are able to upvote posts and comments.
+* Logged in users are able to remove an upvote. 
+* All users are able to view a comment or post and see the downvote reflected in the vote counter.
+
+## 5. Downvoting
+
+###
+
+* Logged in users are able to downvote posts and comments.
+* Logged in users are able to remove an downvote. 
+* All users are able to view a comment or post and see the downvote reflected in the vote counter.
+
+
+## 6. Photos
 
 ### 
 
