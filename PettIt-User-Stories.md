@@ -38,3 +38,14 @@ As a logged in user posting to the app,
 * Read: I would like to be able to view my the photo on my post.
 * Update: I would like to update my post and add more photos if need be. 
 * Delete: I would like to be able to delete a photo from a post if the need arises. 
+
+###
+
+# Voting
+
+As a logged in user, 
+
+* Create: I need to be able to add as upvote/downvote to a post or comment. 
+* Read: I would like to be able to view my vote on a post or comment.
+* Update: I would like to update by removing or adding a vote to a comment or post. 
+* Delete: I would like to be able to delete a vote that I have made on a post or comment. 
