@@ -1,1 +1,1 @@
-![PettIt DB schema](https://github.com/k-dodsonknapp/PetIt/blob/main/Pettit%20DB%20schema.png)
+![PettIt DB schema](https://github.com/k-dodsonknapp/PetIt/blob/main/Pettit%20DB%20schema%20again.png)
