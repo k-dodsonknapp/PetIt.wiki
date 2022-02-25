@@ -49,7 +49,7 @@ As a logged in user,
 - [ ] The user is redirected to an appropriate page
 - [ ] The user has some indication that the user has created a comment.  
 
-# Voting
+# Voting (Bonus)
 
 ###
 
