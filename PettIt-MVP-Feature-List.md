@@ -35,7 +35,7 @@ PettIt is a social media app that allows one to be able to share and view pets t
 * Every community member as well as unregistered users are able to view comments on posts. 
 
 
-## 6. Photos
+## 4. Photos (Bonus)
 
 ### 
 
